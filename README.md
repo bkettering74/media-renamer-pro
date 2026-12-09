@@ -12,10 +12,10 @@ This is the source for the Media Renamer Pro website and help guides, published 
 
 ## Guides
 
-[Naming guide](https://bkettering74.github.io/media-renamer-pro/naming-guide.html) | [Plex and TV naming](https://bkettering74.github.io/media-renamer-pro/folder-and-file-naming.html) | [Emby naming](https://bkettering74.github.io/media-renamer-pro/emby-naming.html) | [Audiobook naming](https://bkettering74.github.io/media-renamer-pro/audiobook-naming.html) | [ROM naming](https://bkettering74.github.io/media-renamer-pro/rom-naming.html) | [Rename photos by date](https://bkettering74.github.io/media-renamer-pro/rename-photos-by-date.html) | [All guides](https://bkettering74.github.io/media-renamer-pro/guides.html)
+[Photo archiving & mass renaming](https://bkettering74.github.io/media-renamer-pro/photo-archive-renaming.html) | [Rename photos by date](https://bkettering74.github.io/media-renamer-pro/rename-photos-by-date.html) | [Audiobook naming](https://bkettering74.github.io/media-renamer-pro/audiobook-naming.html) | [Plex audiobook naming](https://bkettering74.github.io/media-renamer-pro/plex-audiobook-naming.html) | [ROM naming](https://bkettering74.github.io/media-renamer-pro/rom-naming.html) | [Naming guide](https://bkettering74.github.io/media-renamer-pro/naming-guide.html) | [Emby naming](https://bkettering74.github.io/media-renamer-pro/emby-naming.html) | [All guides](https://bkettering74.github.io/media-renamer-pro/guides.html)
 
-## Support
+## Support & Channels
 
-See the [support page](https://bkettering74.github.io/media-renamer-pro/support.html) and the [release notes](https://bkettering74.github.io/media-renamer-pro/release-notes.html).
+See the [support page](https://bkettering74.github.io/media-renamer-pro/support.html), [release notes](https://bkettering74.github.io/media-renamer-pro/release-notes.html), and [YouTube (@MediaRenamerPro)](https://www.youtube.com/@MediaRenamerPro).
 
 Made by Buck Kettering, a solo developer.
