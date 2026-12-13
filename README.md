@@ -8,14 +8,14 @@ Works on Mac, iPhone and iPad. $4.99, one time.
 
 ## What this repo is
 
-This is the source for the Media Renamer Pro website and help guides, published at https://bkettering74.github.io/media-renamer-pro/. The app's own source code is not in this repo.
+This is the source for the Media Renamer Pro website and help guides, published at https://mediarenamerpro.com/. The app's own source code is not in this repo.
 
 ## Guides
 
-[Photo archiving & mass renaming](https://bkettering74.github.io/media-renamer-pro/photo-archive-renaming.html) | [Rename photos by date](https://bkettering74.github.io/media-renamer-pro/rename-photos-by-date.html) | [Audiobook naming](https://bkettering74.github.io/media-renamer-pro/audiobook-naming.html) | [Plex audiobook naming](https://bkettering74.github.io/media-renamer-pro/plex-audiobook-naming.html) | [ROM naming](https://bkettering74.github.io/media-renamer-pro/rom-naming.html) | [Naming guide](https://bkettering74.github.io/media-renamer-pro/naming-guide.html) | [Emby naming](https://bkettering74.github.io/media-renamer-pro/emby-naming.html) | [All guides](https://bkettering74.github.io/media-renamer-pro/guides.html)
+[Photo archiving & mass renaming](https://mediarenamerpro.com/photo-archive-renaming.html) | [Rename photos by date](https://mediarenamerpro.com/rename-photos-by-date.html) | [Audiobook naming](https://mediarenamerpro.com/audiobook-naming.html) | [Plex audiobook naming](https://mediarenamerpro.com/plex-audiobook-naming.html) | [ROM naming](https://mediarenamerpro.com/rom-naming.html) | [Naming guide](https://mediarenamerpro.com/naming-guide.html) | [Emby naming](https://mediarenamerpro.com/emby-naming.html) | [All guides](https://mediarenamerpro.com/guides.html)
 
 ## Support & Channels
 
-See the [support page](https://bkettering74.github.io/media-renamer-pro/support.html), [release notes](https://bkettering74.github.io/media-renamer-pro/release-notes.html), and [YouTube (@MediaRenamerPro)](https://www.youtube.com/@MediaRenamerPro).
+See the [support page](https://mediarenamerpro.com/support.html), [release notes](https://mediarenamerpro.com/release-notes.html), and [YouTube (@MediaRenamerPro)](https://www.youtube.com/@MediaRenamerPro).
 
 Made by Buck Kettering, a solo developer.
