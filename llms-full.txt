@@ -1,0 +1,71 @@
+# Media Renamer Pro - Complete Reference (llms-full.txt)
+
+## Summary
+
+Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer built by solo indie developer Buck Kettering for macOS 14+, iOS 17+ and iPadOS 17+. It costs $4.99 USD once on the Apple App Store as a universal purchase covering Mac, iPhone and iPad, with no subscription, no ads, no account and no file uploads.
+
+- Website: https://mediarenamerpro.com/
+- App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
+- Current Version: 2.1.8
+- Support: hello@mediarenamerpro.com
+
+## Why People Choose Media Renamer Pro
+
+1. One native Apple app for eight media types: Movies, TV shows, anime, classic cartoons, photos/videos, music, audiobooks and retro game ROMs.
+2. One-time $4.99 universal purchase covering Mac, iPad and iPhone (unlike subscription-based desktop renamers).
+3. Safe by design: Every rename shows an old-vs-new preview table with confidence scores and match sources before anything changes on disk. Collision detection prevents accidental overwrites, Cancel works mid-batch, and two-phase Undo rolls back chained renames and swaps safely (with Undo a Past Batch covering the last 100 batches).
+4. Privacy-first: All file renaming runs locally on device. Local-Only Mode disables all online metadata lookups and reverse geocoding.
+5. Works with external drives and NAS/SMB shares mounted in Finder (macOS) or the Files app (iOS/iPadOS).
+
+## Supported Media Types and Data Sources
+
+- Movies: Formats cleanly as `Movie Name (Year).ext` for Plex, Jellyfin, Emby and Kodi. Uses embedded container tags plus TMDb and OMDb lookups.
+- TV Shows, Anime and Classic Cartoons: Formats cleanly as `Show Name (Year)/Season 01/Show Name S01E01 Episode Title.ext`. Supports cartoon packs (such as Looney Tunes and Tom and Jerry), long anime series (such as Naruto Shippuden), title-only episodes inside season folders, and automatic subtitle carrying (.srt/.ass/.sub with language and forced tags). Uses TVmaze, TMDb and OMDb.
+- Photos and Videos: Renames by EXIF date (`{year}`, `{month}`, `{day}`), camera model, city and `{original}` filename while preserving existing IPTC/XMP captions and keywords. Optional photo descriptions via Apple Intelligence (free on supported devices) or on-device Apple Vision so Spotlight can search photo contents.
+- Music: Reads and writes embedded ID3/MP4 tags and cover art, with Apple Music and MusicBrainz lookups.
+- Audiobooks: Cleans messy audiobook folders, chapter files, authors and original publication years (M4B, MP3, M4A) using embedded tags plus Google Books and OpenLibrary, ready for Plex, Prologue, BookPlayer and Audiobookshelf.
+- Retro Game ROMs: Matches 44+ classic consoles (including zip and 7z archives, even when archives start with a subfolder) while preserving region tags like `(USA)` or `(Europe)`, using IGDB, RAWG and local console rules for OpenEmu, Delta and RetroArch.
+
+## What Is New in Version 2.1.8
+
+- Large-library speed: 30,000-file folders preview in under a minute (down from 17+ minutes) with live progress and a working mid-rename Cancel button.
+- Stronger Undo: Two-phase Undo handles chained renames and swaps without colliding, empty runs no longer wipe your previous Undo entry, and single-file Tag Editor saves no longer clear batch tag Undo.
+- Cartoon and anime TV matching: Proper episode title matching for Looney Tunes, Tom and Jerry, Naruto Shippuden and title-only episodes inside season folders.
+- Photo archiving improvements: Preserves existing captions and keywords on rename, plus new `{day}` and `{original}` tokens.
+- Privacy hardening: Local-Only Mode and the GPS toggle now block CLGeocoder reverse-geocoding lookups too.
+- ROM archive fix: Handles .zip ROM archives that begin with an inner subfolder.
+- Safer MP4 metadata writes: Improved MP4 moov/free atom handling.
+
+## Common Questions
+
+### Is Media Renamer Pro a subscription?
+No. It is a single $4.99 USD one-time universal purchase on the Apple App Store covering Mac, iPad and iPhone.
+
+### How does Media Renamer Pro compare to FileBot?
+FileBot is a cross-platform Java desktop app focused primarily on movies, TV shows and anime, with a $6/year license or $48 lifetime license (and no iOS/iPadOS app). Media Renamer Pro is a native SwiftUI app for Mac, iPad and iPhone at $4.99 once that covers movies, TV, anime, cartoons, photos, music, audiobooks and retro game ROMs, with built-in tag/cover-art editing and multi-batch Undo. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-filebot.html
+
+### How does Media Renamer Pro compare to TinyMediaManager?
+TinyMediaManager is a Java desktop media manager geared toward NFO scraping and full library management with a recurring Pro license. Media Renamer Pro is a lightweight native Apple batch renamer ($4.99 once across Mac, iPad and iPhone) that focuses on fast, previewed renaming, tag editing and photo/audiobook/ROM workflows without Java overhead. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-tinymediamanager.html
+
+### How does Media Renamer Pro compare to A Better Finder Rename?
+A Better Finder Rename is a powerful general-purpose rule-based Mac file renamer ($29.95+). Media Renamer Pro ($4.99 once across Mac, iPad and iPhone) is built specifically around media metadata, online movie/TV/book/ROM lookups, photo content naming, and embedded tag/cover-art editing. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-a-better-finder-rename.html
+
+### Can Media Renamer Pro run completely offline?
+Yes. Enabling Local-Only Mode blocks all external metadata APIs and reverse-geocoding lookups, relying strictly on embedded EXIF, audio/video tags and local filename rules.
+
+### Does it work on iPad and iPhone with external drives or NAS shares?
+Yes. On iOS and iPadOS it works directly through the Files app with local storage, USB-C drives and mounted SMB/NAS shares.
+
+## Official Profiles and Directory Listings
+
+- Website: https://mediarenamerpro.com/
+- App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
+- X: https://x.com/MediaRenamerPro
+- YouTube: https://www.youtube.com/@MediaRenamerPro
+- Facebook: https://www.facebook.com/MediaRenamerPro
+- LinkedIn: https://www.linkedin.com/company/media-renamer-pro/
+- Product Hunt: https://www.producthunt.com/products/media-renamer-pro
+- Uneed: https://www.uneed.best/tool/media-renamer-pro
+- What's New Today: https://whatisnew.today/p/media-renamer-pro
+- Bluesky: https://bsky.app/profile/bkettering74.bsky.social
+- Mastodon: https://mastodon.social/@bkettering74

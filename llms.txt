@@ -1,0 +1,66 @@
+# Media Renamer Pro
+
+> Native SwiftUI batch file renamer and metadata organizer for macOS 14+, iOS 17+ and iPadOS 17+. Batch renames movies, TV shows, anime, cartoons, photos, music, audiobooks and retro game ROMs using embedded metadata and online databases, with a full before-and-after preview table and multi-batch Undo.
+
+## Quick Facts
+
+- Developer: Buck Kettering (solo indie developer)
+- Website: https://mediarenamerpro.com/
+- App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
+- Platforms: macOS 14+, iOS 17+, iPadOS 17+ (native SwiftUI, universal Apple App Store app)
+- Pricing: $4.99 USD one-time universal purchase covering Mac, iPhone and iPad. No subscription, no ads, no account required.
+- Current version: 2.1.8
+- Privacy: Runs locally on device; no files are uploaded. Local-Only Mode blocks all external network lookups and reverse geocoding.
+- Support email: hello@mediarenamerpro.com
+
+## Core Capabilities
+
+- Media types: Movies, TV shows (including classic cartoon packs like Looney Tunes and Tom and Jerry, plus long anime runs like Naruto Shippuden), Photos and Videos (EXIF dates, camera model, city, preserved captions/keywords, Apple Intelligence or on-device Vision descriptions), Music (ID3/MP4 tags), Audiobooks (M4B/MP3/M4A), Retro Game ROMs (44+ consoles, zip/7z archives, region tags), and generic files.
+- Media server formats: Out-of-the-box templates for Plex, Jellyfin, Emby, Kodi and Audiobookshelf, including optional subtitle carrying and NAS/SMB share support.
+- Safety first: Full before-and-after preview table with confidence scores and match sources before anything touches disk, collision protection, working mid-batch Cancel, and two-phase Undo for chained renames and swaps (plus Undo a Past Batch for the last 100 runs).
+- Performance: Handles 30,000-file folders in under a minute with live progress.
+- Tag and cover art editor: Edit embedded metadata tags and embed cover art for MP3, M4A, M4B, MP4, M4V, MKV and WebM files.
+- Watched Folders: Re-scan saved local or NAS folders and load only newly added files.
+
+## Core Pages
+
+- [Home](https://mediarenamerpro.com/): Overview, video demo, FAQ and App Store link.
+- [Features](https://mediarenamerpro.com/features.html): Complete feature breakdown across all media types.
+- [Release Notes](https://mediarenamerpro.com/release-notes.html): Full changelog through version 2.1.8.
+- [Guides Index](https://mediarenamerpro.com/guides.html): Directory of all naming and workflow guides.
+- [Support](https://mediarenamerpro.com/support.html): Troubleshooting, FAQ and contact details.
+- [Privacy Policy](https://mediarenamerpro.com/privacy.html): Local processing, optional lookups and zero file uploads.
+
+## Comparisons
+
+- [Media Renamer Pro vs FileBot](https://mediarenamerpro.com/media-renamer-pro-vs-filebot.html): Side-by-side comparison on media types, Apple platforms, preview/undo, data sources and one-time vs recurring pricing.
+- [Media Renamer Pro vs TinyMediaManager](https://mediarenamerpro.com/media-renamer-pro-vs-tinymediamanager.html): Native SwiftUI Mac/iOS batch renamer vs Java desktop media manager.
+- [Media Renamer Pro vs A Better Finder Rename](https://mediarenamerpro.com/media-renamer-pro-vs-a-better-finder-rename.html): Metadata-driven media renamer vs rule-based general file renamer.
+
+## Key Guides
+
+- [Photo Archive Renaming](https://mediarenamerpro.com/photo-archive-renaming.html): Rebuilding and renaming 32,000+ family photos from phone dumps, Facebook downloads and scans so Spotlight finds them.
+- [Rename Photos by Date](https://mediarenamerpro.com/rename-photos-by-date.html): Organizing photos by EXIF date, camera model and location while keeping captions and keywords.
+- [Audiobook Naming Guide](https://mediarenamerpro.com/audiobook-naming.html): Fixing audiobook folders, years, chapters and tags for BookPlayer, Prologue and Audiobookshelf.
+- [Plex Audiobook Naming](https://mediarenamerpro.com/plex-audiobook-naming.html): Structuring MP3/M4B audiobooks cleanly for Plex.
+- [Retro Game ROM Naming](https://mediarenamerpro.com/rom-naming.html): Batch renaming ROM sets and zip/7z archives for OpenEmu, Delta and RetroArch while keeping region tags.
+- [Folder and File Naming for Plex, Jellyfin, Emby and Kodi](https://mediarenamerpro.com/folder-and-file-naming.html): Recommended movie and TV naming conventions.
+- [Naming Guide](https://mediarenamerpro.com/naming-guide.html): Tokens, templates and syntax reference.
+- [Emby Naming Guide](https://mediarenamerpro.com/emby-naming.html): Clean folder and episode formats for Emby libraries.
+- [Move a Plex Library Safely](https://mediarenamerpro.com/move-plex-library.html): Renaming and migrating media without losing matches.
+- [Subtitle Naming](https://mediarenamerpro.com/subtitle-naming.html): Carrying .srt and language/forced tags alongside renamed videos.
+- [Rename New Files Only (Watched Folders)](https://mediarenamerpro.com/rename-new-files-only.html): Incremental renaming for active media libraries.
+- [SMB and NAS Renaming](https://mediarenamerpro.com/smb-nas-renaming.html): Working safely with Synology, TrueNAS, Unraid and SMB shares from Mac, iPad and iPhone.
+- [Batch Rename Safety](https://mediarenamerpro.com/batch-rename-safety.html): Preview tables, collision checks and multi-batch Undo.
+- [Edit Tags and Cover Art](https://mediarenamerpro.com/edit-tags-and-cover-art.html): Editing embedded ID3, MP4 and MKV tags and artwork.
+- [Find Cover Art Online](https://mediarenamerpro.com/find-cover-art-online.html): Looking up and embedding album, movie and TV artwork.
+- [Clean and Fill Missing Tags](https://mediarenamerpro.com/clean-and-fill-tags.html): Repairing incomplete audio and video metadata.
+- [Fix a Wrong Match](https://mediarenamerpro.com/fix-a-wrong-match.html): Overriding an automatic metadata match before applying.
+- [Confidence Percentage Explained](https://mediarenamerpro.com/confidence-percentage-explained.html): How match confidence scoring works.
+- [Repair Tags Without Renaming](https://mediarenamerpro.com/repair-tags-when-you-keep-the-filename.html): Writing clean metadata while keeping existing filenames.
+- [Tofa / Media Library Naming](https://mediarenamerpro.com/tofa-naming.html): Structuring mixed media folders.
+- [Workflows Overview](https://mediarenamerpro.com/workflows-in-2-0.html): Guided and Experienced layouts for batch workflows.
+
+## Full Context
+
+- [Full plain-text reference (llms-full.txt)](https://mediarenamerpro.com/llms-full.txt)
