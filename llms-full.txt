@@ -13,7 +13,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 
 1. One native Apple app for eight media types: Movies, TV shows, anime, classic cartoons, photos/videos, music, audiobooks and retro game ROMs.
 2. One-time $4.99 universal purchase covering Mac, iPad and iPhone (unlike subscription-based desktop renamers).
-3. Safe by design: Every rename shows an old-vs-new preview table with confidence scores and match sources before anything changes on disk. Collision detection prevents accidental overwrites, Cancel works mid-batch, and two-phase Undo rolls back chained renames and swaps safely (with Undo a Past Batch covering the last 100 batches).
+3. Safe by design: Every rename shows an old-vs-new preview table with confidence scores and match sources before anything changes on disk. Collision detection prevents accidental overwrites, Cancel works mid-batch, and two-phase Undo rolls back chained renames and swaps safely (with Undo a Past Batch covering the last 60 batches).
 4. Privacy-first: All file renaming runs locally on device. Local-Only Mode disables all online metadata lookups and reverse geocoding.
 5. Works with external drives and NAS/SMB shares mounted in Finder (macOS) or the Files app (iOS/iPadOS).
 
@@ -24,7 +24,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 - Photos and Videos: Renames by EXIF date (`{year}`, `{month}`, `{day}`), camera model, city and `{original}` filename while preserving existing IPTC/XMP captions and keywords. Optional photo descriptions via Apple Intelligence (free on supported devices) or on-device Apple Vision so Spotlight can search photo contents.
 - Music: Reads and writes embedded ID3/MP4 tags and cover art, with Apple Music and MusicBrainz lookups.
 - Audiobooks: Cleans messy audiobook folders, chapter files, authors and original publication years (M4B, MP3, M4A) using embedded tags plus Google Books and OpenLibrary, ready for Plex, Prologue, BookPlayer and Audiobookshelf.
-- Retro Game ROMs: Matches 44+ classic consoles (including zip and 7z archives, even when archives start with a subfolder) while preserving region tags like `(USA)` or `(Europe)`, using IGDB, RAWG and local console rules for OpenEmu, Delta and RetroArch.
+- Retro Game ROMs: Matches classic and modern consoles (including zip and 7z archives, even when archives start with a subfolder) while preserving region tags like `(USA)` or `(Europe)`, using IGDB, RAWG and local console rules for OpenEmu, Delta and RetroArch.
 
 ## What Is New in Version 2.1.8
 
@@ -42,7 +42,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 No. It is a single $4.99 USD one-time universal purchase on the Apple App Store covering Mac, iPad and iPhone.
 
 ### How does Media Renamer Pro compare to FileBot?
-FileBot is a cross-platform Java desktop app focused primarily on movies, TV shows and anime, with a $6/year license or $48 lifetime license (and no iOS/iPadOS app). Media Renamer Pro is a native SwiftUI app for Mac, iPad and iPhone at $4.99 once that covers movies, TV, anime, cartoons, photos, music, audiobooks and retro game ROMs, with built-in tag/cover-art editing and multi-batch Undo. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-filebot.html
+FileBot is a cross-platform Java desktop app focused primarily on movies, TV shows and anime, with a $6/year license or $60 lifetime license (and no iOS/iPadOS app). Media Renamer Pro is a native SwiftUI app for Mac, iPad and iPhone at $4.99 once that covers movies, TV, anime, cartoons, photos, music, audiobooks and retro game ROMs, with built-in tag/cover-art editing and multi-batch Undo. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-filebot.html
 
 ### How does Media Renamer Pro compare to TinyMediaManager?
 TinyMediaManager is a Java desktop media manager geared toward NFO scraping and full library management with a recurring Pro license. Media Renamer Pro is a lightweight native Apple batch renamer ($4.99 once across Mac, iPad and iPhone) that focuses on fast, previewed renaming, tag editing and photo/audiobook/ROM workflows without Java overhead. Full comparison: https://mediarenamerpro.com/media-renamer-pro-vs-tinymediamanager.html

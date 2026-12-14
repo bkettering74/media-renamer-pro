@@ -15,9 +15,9 @@
 
 ## Core Capabilities
 
-- Media types: Movies, TV shows (including classic cartoon packs like Looney Tunes and Tom and Jerry, plus long anime runs like Naruto Shippuden), Photos and Videos (EXIF dates, camera model, city, preserved captions/keywords, Apple Intelligence or on-device Vision descriptions), Music (ID3/MP4 tags), Audiobooks (M4B/MP3/M4A), Retro Game ROMs (44+ consoles, zip/7z archives, region tags), and generic files.
+- Media types: Movies, TV shows (including classic cartoon packs like Looney Tunes and Tom and Jerry, plus long anime runs like Naruto Shippuden), Photos and Videos (EXIF dates, camera model, city, preserved captions/keywords, Apple Intelligence or on-device Vision descriptions), Music (ID3/MP4 tags), Audiobooks (M4B/MP3/M4A), Retro Game ROMs (classic and modern consoles, zip/7z archives, region tags), and generic files.
 - Media server formats: Out-of-the-box templates for Plex, Jellyfin, Emby, Kodi and Audiobookshelf, including optional subtitle carrying and NAS/SMB share support.
-- Safety first: Full before-and-after preview table with confidence scores and match sources before anything touches disk, collision protection, working mid-batch Cancel, and two-phase Undo for chained renames and swaps (plus Undo a Past Batch for the last 100 runs).
+- Safety first: Full before-and-after preview table with confidence scores and match sources before anything touches disk, collision protection, working mid-batch Cancel, and two-phase Undo for chained renames and swaps (plus Undo a Past Batch for the last 60 runs).
 - Performance: Handles 30,000-file folders in under a minute with live progress.
 - Tag and cover art editor: Edit embedded metadata tags and embed cover art for MP3, M4A, M4B, MP4, M4V, MKV and WebM files.
 - Watched Folders: Re-scan saved local or NAS folders and load only newly added files.
@@ -45,7 +45,7 @@
 - [Plex Audiobook Naming](https://mediarenamerpro.com/plex-audiobook-naming.html): Structuring MP3/M4B audiobooks cleanly for Plex.
 - [Retro Game ROM Naming](https://mediarenamerpro.com/rom-naming.html): Batch renaming ROM sets and zip/7z archives for OpenEmu, Delta and RetroArch while keeping region tags.
 - [Folder and File Naming for Plex, Jellyfin, Emby and Kodi](https://mediarenamerpro.com/folder-and-file-naming.html): Recommended movie and TV naming conventions.
-- [Naming Guide](https://mediarenamerpro.com/naming-guide.html): Tokens, templates and syntax reference.
+- [Naming Guide](https://mediarenamerpro.com/naming-guide.html): How to name TV and movie files so Plex and Jellyfin match them: folders, SxxExx, anime ordering, subtitles and NFO files.
 - [Emby Naming Guide](https://mediarenamerpro.com/emby-naming.html): Clean folder and episode formats for Emby libraries.
 - [Move a Plex Library Safely](https://mediarenamerpro.com/move-plex-library.html): Renaming and migrating media without losing matches.
 - [Subtitle Naming](https://mediarenamerpro.com/subtitle-naming.html): Carrying .srt and language/forced tags alongside renamed videos.
@@ -58,7 +58,7 @@
 - [Fix a Wrong Match](https://mediarenamerpro.com/fix-a-wrong-match.html): Overriding an automatic metadata match before applying.
 - [Confidence Percentage Explained](https://mediarenamerpro.com/confidence-percentage-explained.html): How match confidence scoring works.
 - [Repair Tags Without Renaming](https://mediarenamerpro.com/repair-tags-when-you-keep-the-filename.html): Writing clean metadata while keeping existing filenames.
-- [Tofa / Media Library Naming](https://mediarenamerpro.com/tofa-naming.html): Structuring mixed media folders.
+- [tofa Naming](https://mediarenamerpro.com/tofa-naming.html): How tofa expects movie, TV, edition and subtitle files to be named.
 - [Workflows Overview](https://mediarenamerpro.com/workflows-in-2-0.html): Guided and Experienced layouts for batch workflows.
 
 ## Full Context
