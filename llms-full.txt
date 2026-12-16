@@ -6,7 +6,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 
 - Website: https://mediarenamerpro.com/
 - App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
-- Current Version: 2.1.8
+- Current Version: 2.1.9
 - Support: hello@mediarenamerpro.com
 
 ## Why People Choose Media Renamer Pro
@@ -26,7 +26,15 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 - Audiobooks: Cleans messy audiobook folders, chapter files, authors and original publication years (M4B, MP3, M4A) using embedded tags plus Google Books and OpenLibrary, ready for Plex, Prologue, BookPlayer and Audiobookshelf.
 - Retro Game ROMs: Matches classic and modern consoles (including zip and 7z archives, even when archives start with a subfolder) while preserving region tags like `(USA)` or `(Europe)`, using IGDB, RAWG and local console rules for OpenEmu, Delta and RetroArch.
 
-## What Is New in Version 2.1.8
+## What Is New in Version 2.1.9
+
+- Photo archiving: front and back scanned prints stay paired automatically (backs keep the front name plus `(back)`), and Set Real Date and Time shifts dates across a whole batch of photo filenames from one known anchor photo.
+- TV episode ordering and cleanup: new Episode Order setting (TMDb default or TheTVDB order via TMDb episode groups), strips ITA/ENG style language tags from messy filenames, and blocks TMDb "Episode 7" placeholders from replacing real titles.
+- Faster batches and Apply: cached reference face prints, shared image context, removed per-file Apply delays, and offline NAS/USB folder bookmarks are preserved instead of dropped.
+- Usability polish: Undo asks before running, Mac keyboard shortcuts (`Cmd+O`, `Cmd+R`, `Cmd+Return`, `Cmd+L`), inline Fix Match on low-confidence rows, clearer iPhone row reasons and year warnings, and fixed narrow-screen overlap in iOS Photos & AI settings.
+- Privacy and reliability: hardened Keychain storage and Local-Only IPv4/IPv6 checks, consent and metadata stripping for shared face packs, excluded the app's own run logs from scans, and applied-run debug logs.
+
+## Highlights from Version 2.1.8
 
 - Large-library speed: 30,000-file folders preview in under a minute (down from 17+ minutes) with live progress and a working mid-rename Cancel button.
 - Stronger Undo: Two-phase Undo handles chained renames and swaps without colliding, empty runs no longer wipe your previous Undo entry, and single-file Tag Editor saves no longer clear batch tag Undo.

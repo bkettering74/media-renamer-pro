@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Media Renamer Pro Release Notes: 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier</title>
-<meta name="description" content="Every Media Renamer Pro update: 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
+<title>Media Renamer Pro Release Notes: 2.1.9, 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier</title>
+<meta name="description" content="Every Media Renamer Pro update: 2.1.9 front/back photo scans, batch date shifting and TheTVDB episode order, 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://mediarenamerpro.com/release-notes.html">
 <meta name="theme-color" content="#0b0a1f">
 <meta name="apple-itunes-app" content="app-id=6761764615">
 <meta name="author" content="Buck Kettering">
 <meta property="og:site_name" content="Media Renamer Pro">
-<meta property="og:title" content="Media Renamer Pro Release Notes: 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier">
-<meta property="og:description" content="Every Media Renamer Pro update: 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
+<meta property="og:title" content="Media Renamer Pro Release Notes: 2.1.9, 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier">
+<meta property="og:description" content="Every Media Renamer Pro update: 2.1.9 front/back photo scans, batch date shifting and TheTVDB episode order, 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mediarenamerpro.com/release-notes.html">
 <meta property="og:image" content="https://mediarenamerpro.com/media/v14/og-image.jpg">
@@ -22,8 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@MediaRenamerPro">
 <meta name="twitter:creator" content="@MediaRenamerPro">
-<meta name="twitter:title" content="Media Renamer Pro Release Notes: 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier">
-<meta name="twitter:description" content="Every Media Renamer Pro update: 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
+<meta name="twitter:title" content="Media Renamer Pro Release Notes: 2.1.9, 2.1.8, 2.1.7, 2.1.6, 2.1.5, 2.1.4, 2.1.3, 2.1, 2.0 and earlier">
+<meta name="twitter:description" content="Every Media Renamer Pro update: 2.1.9 front/back photo scans, batch date shifting and TheTVDB episode order, 2.1.8 fast 30,000-file batches and cartoon/anime TV matching, 2.1.7 audiobook years your way, 2.1.6 first-edition audiobook years, 2.1.5 fix albums from greatest hits, 2.1.4 share faces with family, 2.1.3 undo any past batch, 2.1 Apple Intelligence photo names, 2.0 tag editor.">
 <meta name="twitter:image" content="https://mediarenamerpro.com/media/v14/og-image.jpg">
 <link rel="icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/13/b0/ea13b0ed-9324-8f76-720c-9cf1814bc34e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/128x128bb.jpg">
 <link rel="apple-touch-icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/13/b0/ea13b0ed-9324-8f76-720c-9cf1814bc34e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/180x180bb.jpg">
@@ -55,6 +55,26 @@
     <p class="standfirst">What changed in each version, in plain words.</p>
   </header>
   <div class="prose">
+    <h2 id="v2-1-9">Version 2.1.9: front/back scanned photos, batch date shifting, TheTVDB episode order</h2>
+    <p>Photo archiving tools built from real family-archive feedback, TheTVDB episode ordering for TV shows, Mac keyboard shortcuts, faster photo batches, and tighter Keychain and Local-Only security.</p>
+    <h3>Photos &amp; Archiving</h3>
+    <ul>
+      <li>Front and back scans: paired scanned prints stay together automatically, with scanned backs keeping the front name plus <code>(back)</code>.</li>
+      <li>Set Real Date and Time: shift dates across a whole batch of photo filenames from one known anchor photo.</li>
+      <li>Faster photo batches: cached reference face prints and a shared image context speed up large photo runs, with one redraw per photo.</li>
+      <li>iOS settings fix: Photos &amp; AI model rows no longer overlap on narrow iPhone screens.</li>
+    </ul>
+    <h3>TV Shows &amp; Matching</h3>
+    <ul>
+      <li>Episode Order setting: choose TMDb default order or TheTVDB order (via TMDb episode groups).</li>
+      <li>Cleaner TV names: strips language tags like <code>ITA</code> and <code>ENG</code> from messy filenames, and stops TMDb "Episode 7" placeholders from replacing real titles.</li>
+    </ul>
+    <h3>Usability, Performance &amp; Privacy</h3>
+    <ul>
+      <li>Safer Undo and shortcuts: Undo now asks before running, Mac adds keyboard shortcuts (<code>Cmd+O</code>, <code>Cmd+R</code>, <code>Cmd+Return</code>, <code>Cmd+L</code>), low-confidence rows get inline Fix Match, and iPhone shows row reasons and year warnings clearly.</li>
+      <li>Faster Apply and NAS bookmarks: removed per-file delays during Apply, and kept offline NAS and USB folder bookmarks intact instead of dropping them.</li>
+      <li>Security and reliability: hardened Keychain storage and Local-Only IPv4/IPv6 network checks, added consent and metadata stripping to shared face packs, excluded the app's own run logs from scans, and wrote applied-run results and skips to debug logs.</li>
+    </ul>
     <h2 id="v2-1-8">Version 2.1.8: fast 30,000-file batches, cartoon &amp; anime matching, safer Undo</h2>
     <p>Huge speedups on massive folders, live progress and Cancel during Preview and Rename, stronger two-phase Undo, tighter photo privacy, and smarter cartoon and anime matching.</p>
     <h3>Speed &amp; Big Folders</h3>
@@ -193,7 +213,7 @@
         <h2>App</h2>
         <ul>
           <li><a href="https://apps.apple.com/app/apple-store/id6761764615?pt=128751966&amp;ct=website&amp;mt=8">App Store</a></li>
-          <li><a href="./#whats-new">What's new in 2.1.8</a></li>
+          <li><a href="./#whats-new">What's new in 2.1.9</a></li>
           <li><a href="features.html">All features</a></li><li><a href="release-notes.html">Release notes</a></li>
           <li><a href="support.html">Support and FAQ</a></li>
           <li><a href="workflows-in-2-0.html">Tag editor how-to guides</a></li>
