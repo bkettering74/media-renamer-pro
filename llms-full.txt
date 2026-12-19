@@ -28,7 +28,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 
 ## What Is New in Version 2.1.9
 
-- Photo archiving: front and back scanned prints stay paired automatically (backs keep the front name plus `(back)`), and Set Real Date and Time shifts dates across a whole batch of photo filenames from one known anchor photo.
+- Photo archiving: front and back scanned prints stay paired automatically (backs keep the front name plus `(back)`), and Set Real Date and Time shifts photo filename dates from one known anchor photo (same camera by default, whole batch optional; the photos themselves are not edited).
 - TV episode ordering and cleanup: new Episode Order setting (TMDb default or TheTVDB order via TMDb episode groups), strips ITA/ENG style language tags from messy filenames, and blocks TMDb "Episode 7" placeholders from replacing real titles.
 - Faster batches and Apply: cached reference face prints, shared image context, removed per-file Apply delays, and offline NAS/USB folder bookmarks are preserved instead of dropped.
 - Usability polish: Undo asks before running, Mac keyboard shortcuts (`Cmd+O`, `Cmd+R`, `Cmd+Return`, `Cmd+L`), inline Fix Match on low-confidence rows, clearer iPhone row reasons and year warnings, and fixed narrow-screen overlap in iOS Photos & AI settings.
