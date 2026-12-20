@@ -9,7 +9,7 @@
 - App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
 - Platforms: macOS 14+, iOS 17+, iPadOS 17+ (native SwiftUI, universal Apple App Store app)
 - Pricing: $4.99 USD one-time universal purchase covering Mac, iPhone and iPad. No subscription, no ads, no account required.
-- Current version: 2.1.9
+- Current version: 2.2
 - Privacy: Runs locally on device; no files are uploaded. Local-Only Mode blocks all external network lookups and reverse geocoding.
 - Support email: hello@mediarenamerpro.com
 
@@ -21,12 +21,14 @@
 - Performance: Handles 30,000-file folders in under a minute with live progress.
 - Tag and cover art editor: Edit embedded metadata tags and embed cover art for MP3, M4A, M4B, MP4, M4V, MKV and WebM files.
 - Watched Folders: Re-scan saved local or NAS folders and load only newly added files.
+- Organize into folders (2.2): Moves loose files into per-title, show, artist or date folders, with one-click Plex, Jellyfin and Audiobookshelf layouts, plus `{tmdbId}`, `{tvdbId}` and `{imdbId}` naming tokens.
+- Languages: English and German.
 
 ## Core Pages
 
 - [Home](https://mediarenamerpro.com/): Overview, video demo, FAQ and App Store link.
 - [Features](https://mediarenamerpro.com/features.html): Complete feature breakdown across all media types.
-- [Release Notes](https://mediarenamerpro.com/release-notes.html): Full changelog through version 2.1.9.
+- [Release Notes](https://mediarenamerpro.com/release-notes.html): Full changelog through version 2.2.
 - [Guides Index](https://mediarenamerpro.com/guides.html): Directory of all naming and workflow guides.
 - [Support](https://mediarenamerpro.com/support.html): Troubleshooting, FAQ and contact details.
 - [Privacy Policy](https://mediarenamerpro.com/privacy.html): Local processing, optional lookups and zero file uploads.

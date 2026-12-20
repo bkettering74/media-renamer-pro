@@ -6,6 +6,17 @@ Works on Mac, iPhone and iPad. $4.99, one time.
 
 **[Get Media Renamer Pro on the App Store](https://apps.apple.com/us/app/id6761764615)**
 
+![Media Renamer Pro on Mac renaming ten messy movie files](media/v22/mac-01-movies-1600.jpg)
+
+## New in 2.2
+
+- **Organize into folders.** Loose movies, TV episodes, music, audiobooks and photos move into folders by title, show, artist or date. One-click layouts for Plex, Jellyfin and Audiobookshelf. Undo puts it all back.
+- **The ID in the name.** `{tmdbId}`, `{tvdbId}` and `{imdbId}` tokens so your media server matches the exact title.
+- **Audiobookshelf ready.** Narrator and series tokens, plus an optional `metadata.json` per book.
+- **Live Photos stay together**, and the app is now in German.
+
+Full list on the [release notes page](https://mediarenamerpro.com/release-notes.html).
+
 ## What this repo is
 
 This is the source for the Media Renamer Pro website and help guides, published at https://mediarenamerpro.com/. The app's own source code is not in this repo.
