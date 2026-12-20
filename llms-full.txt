@@ -6,7 +6,7 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 
 - Website: https://mediarenamerpro.com/
 - App Store: https://apps.apple.com/us/app/media-renamer-pro-batch-file/id6761764615
-- Current Version: 2.1.9
+- Current Version: 2.2
 - Support: hello@mediarenamerpro.com
 
 ## Why People Choose Media Renamer Pro
@@ -26,7 +26,15 @@ Media Renamer Pro is a native SwiftUI batch file renamer and metadata organizer 
 - Audiobooks: Cleans messy audiobook folders, chapter files, authors and original publication years (M4B, MP3, M4A) using embedded tags plus Google Books and OpenLibrary, ready for Plex, Prologue, BookPlayer and Audiobookshelf.
 - Retro Game ROMs: Matches classic and modern consoles (including zip and 7z archives, even when archives start with a subfolder) while preserving region tags like `(USA)` or `(Europe)`, using IGDB, RAWG and local console rules for OpenEmu, Delta and RetroArch.
 
-## What Is New in Version 2.1.9
+## What Is New in Version 2.2
+- Organize into folders: moves loose movies, TV episodes, music, audiobooks and photos into folders by title, show, artist or date, with a layout per media type and one-click layouts for Plex and Jellyfin (movies and TV) and Audiobookshelf. Undo puts every file back and removes the folders it made.
+- New naming tokens: `{tmdbId}`, `{tvdbId}` and `{imdbId}` put the database ID in the name for exact matching in Plex, Jellyfin and Emby; `{narratorBraced}` adds the narrator; `{series}` and `{seriesPart}` put audiobooks in series order from Audible.
+- Audiobookshelf: optional `metadata.json` per book folder with series, narrator and Audible ASIN (removed by Undo), and the preview explains when series or narrator is left out.
+- Photos: Live Photos stay paired (the video gets the same name and folder, tagged Live), and scanned backs with no front are flagged.
+- The whole app is available in German, including Settings, preview notes, messages and the Activity log.
+- New orange look by default, shorter help text, and fixes from real library runs.
+
+## Highlights from Version 2.1.9
 
 - Photo archiving: front and back scanned prints stay paired automatically (backs keep the front name plus `(back)`), and Set Real Date and Time shifts photo filename dates from one known anchor photo (same camera by default, whole batch optional; the photos themselves are not edited).
 - TV episode ordering and cleanup: new Episode Order setting (TMDb default or TheTVDB order via TMDb episode groups), strips ITA/ENG style language tags from messy filenames, and blocks TMDb "Episode 7" placeholders from replacing real titles.
