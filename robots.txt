@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mediarenamerpro.com/sitemap-pages.xml
 Sitemap: https://mediarenamerpro.com/sitemap.xml
